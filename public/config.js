@@ -4,7 +4,7 @@
 window.KIT_CONFIG = {
   membershipUrl: "https://club.millionheir.co",
   videos: {
-    welcome: "",            // Upload the real welcome video ("Welcome, welcome you powerhouse woman…") and paste its ID here
+    welcome: "nSapeFkMskw",            // Upload the real welcome video ("Welcome, welcome you powerhouse woman…") and paste its ID here
     step0: "1lqGBe1IdEc",
     step1: "ojZqC0iKdOA",
     step2: "HJsl_NfTAjc",

@@ -1,0 +1,9 @@
+{
+  "name": "Low Maintenance Millionheir Launch Kit",
+  "short_name": "Launch Kit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#faf6f0",
+  "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

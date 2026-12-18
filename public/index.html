@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Low Maintenance Millionheir Launch Kit</title>
+  <meta name="description" content="Build your Flagship Offer, Fast Win Product and Freeze-the-Scroll Ad Set in one long weekend." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#faf6f0" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Launch Kit" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- SIGN IN -->
+  <main id="gate" class="screen" hidden>
+    <div class="gate-inner">
+      <div class="wordmark">MILLION<span>HEIR</span></div>
+      <h1 class="serif">The Low Maintenance Millionheir <em>Launch Kit</em></h1>
+      <p class="lede">One weekend. Three things. A sales system that keeps working after you close the laptop.</p>
+      <form id="gate-form">
+        <label for="name">Your first name</label>
+        <input id="name" name="name" type="text" required maxlength="40" autocomplete="given-name" />
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required maxlength="120" autocomplete="email" />
+        <label for="passcode">Access code (from your purchase email)</label>
+        <input id="passcode" name="passcode" type="password" required maxlength="80" />
+        <p id="gate-error" class="error" role="alert"></p>
+        <button type="submit" class="btn primary">Open my Launch Kit</button>
+      </form>
+      <p class="fine">Your answers and drafts are saved only on this device, and no one at MILLIONHEIR can see them.</p>
+    </div>
+  </main>
+
+  <!-- WELCOME -->
+  <main id="welcome" class="screen" hidden>
+    <header class="topbar"><div class="wordmark small">MILLION<span>HEIR</span></div></header>
+    <div class="welcome-inner">
+      <p class="kicker">Welcome to your Launch Kit</p>
+      <h1 class="serif"><span id="welcome-name"></span>This is the weekend you <em>stop thinking about it.</em></h1>
+      <div id="welcome-video" class="video" hidden></div>
+      <p class="lede">It's 14 short steps, but you're really creating just three things:</p>
+      <div class="cards three">
+        <div class="card"><h3>1 · Flagship Offer</h3><p>The signature transformation you're becoming known for. Steps 1–4.</p></div>
+        <div class="card"><h3>2 · Fast Win Product</h3><p>A $27–$47 piece of it she can buy today, with the page and emails that sell it. Steps 5–10.</p></div>
+        <div class="card"><h3>3 · Freeze-the-Scroll Ad Set</h3><p>The posts, ad and launch that put it in front of her. Steps 11–14.</p></div>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>Your long weekend</h3><p><strong>Friday night:</strong> steps 1–4. <strong>Saturday:</strong> steps 5–9. <strong>Sunday:</strong> steps 10–13. <strong>By Day 7:</strong> step 14, go live.</p></div>
+        <div class="card"><h3>How every step works</h3><p>A short video from Robyn-Ann, a few questions for you, then a first draft written in your voice. Edit it, make it bolder, copy it, done.</p></div>
+      </div>
+      <p class="decision serif"><em>Decide this is your weekend.</em> Start with your brand kit.</p>
+      <button id="start-btn" class="btn primary">Start with my brand kit</button>
+    </div>
+  </main>
+
+  <!-- THE APP -->
+  <div id="app" class="screen" hidden>
+    <header class="topbar app-bar">
+      <button id="nav-toggle" class="icon-btn nav-toggle" aria-label="Show steps">☰</button>
+      <div class="wordmark small">MILLION<span>HEIR</span></div>
+      <div class="progress-wrap" aria-label="Progress">
+        <div class="progress"><div id="progress-fill" class="progress-fill"></div></div>
+        <span id="progress-text" class="progress-text"></span>
+      </div>
+      <button id="menu-btn" class="icon-btn" aria-label="Menu">⋯</button>
+    </header>
+    <div class="layout">
+      <nav id="nav" class="nav" aria-label="Steps"></nav>
+      <main id="main" class="main"></main>
+    </div>
+  </div>
+
+  <!-- SALES PAGE PREVIEW -->
+  <section id="preview" class="overlay" hidden>
+    <div class="report-actions no-print">
+      <button id="close-preview" class="btn ghost small">← Back</button>
+      <span class="preview-note">Your sales page in your colors and fonts</span>
+    </div>
+    <div id="design-sheet" class="design-sheet"></div>
+    <article id="preview-page" class="preview-page"></article>
+  </section>
+
+  <!-- MILLIONHEIR MAP -->
+  <section id="map" class="overlay" hidden>
+    <div class="report-actions no-print">
+      <button id="close-map" class="btn ghost small">← Back</button>
+      <button id="print-map" class="btn primary small">Download PDF</button>
+    </div>
+    <article id="map-body" class="report"></article>
+  </section>
+
+  <!-- MENU -->
+  <div id="menu-sheet" class="sheet" hidden>
+    <div class="sheet-card">
+      <h3 class="serif">Your Launch Kit</h3>
+      <p>Your work is saved on this device. To move to another device, download a backup here and open it there.</p>
+      <div class="sheet-col">
+        <button id="open-map" class="btn ghost small">View my Millionheir Map</button>
+        <button id="backup-btn" class="btn ghost small">Download a backup</button>
+        <label class="btn ghost small file-btn">Restore a backup<input id="restore-input" type="file" accept="application/json" hidden /></label>
+        <a id="member-link" class="btn ghost small" target="_blank" rel="noopener">Join the MILLIONHEIR Membership</a>
+        <button id="erase-btn" class="btn danger small">Erase everything on this device</button>
+        <button class="btn primary small" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHANGE SOMETHING -->
+  <div id="revise-sheet" class="sheet" hidden>
+    <div class="sheet-card">
+      <h3 class="serif">What should change?</h3>
+      <textarea id="revise-input" rows="4" maxlength="1500" placeholder="e.g. Make email 3 shorter and mention my two daughters."></textarea>
+      <div class="sheet-row">
+        <button class="btn ghost small" data-close>Cancel</button>
+        <button id="revise-go" class="btn primary small">Rewrite it</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="/vendor/marked.min.js"></script>
+  <script src="/vendor/purify.min.js"></script>
+  <script src="/config.js"></script>
+  <script src="/steps.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

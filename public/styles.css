@@ -35,8 +35,8 @@ h1.serif em, h2.serif em { color: var(--red); }
 .error { color: #b3261e; font-size: 0.85rem; min-height: 1.2em; margin: 0.25rem 0 0; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; font-family: var(--sans); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 999px; padding: 0.9rem 1.6rem; border: 1px solid transparent; cursor: pointer; text-decoration: none; transition: background .2s, border-color .2s, opacity .2s; min-height: 44px; }
-.btn.primary { background: var(--ink); color: #ee2b2b; }
-.btn.primary:hover { background: #000; color: #ff3a3a; }
+.btn.primary { background: var(--ink); color: #cdc4b4; }
+.btn.primary:hover { background: #000; color: #e6dccb; }
 .invite .btn.primary { background: #fff; color: var(--red); }
 .invite .btn.primary:hover { background: #f3ece2; }
 .btn.ghost { background: var(--panel); color: var(--ink); border-color: var(--line); }

@@ -1,9 +1,9 @@
 /* The Launch Kit's steps: questions, finish lines and tool guides.
    Edit the words freely. Keep each step's "id" unchanged so saved progress still lines up. */
 window.KIT_THINGS = [
-  { id: "flagship", name: "Your Flagship Offer", short: "Flagship Offer", when: "Friday night" },
-  { id: "fastwin", name: "Your Fast Win Product", short: "Fast Win Product", when: "Saturday" },
-  { id: "adset", name: "Your Freeze-the-Scroll Ad Set", short: "Freeze-the-Scroll Ad Set", when: "Sunday · live by Day 7" },
+  { id: "flagship", name: "Your Dreamy $500 Offer", short: "Dreamy $500 Offer", when: "Friday night" },
+  { id: "fastwin", name: "Your Delicious Magnet", short: "Delicious Magnet", when: "Saturday" },
+  { id: "adset", name: "Your Disruptive Ad", short: "Disruptive Ad", when: "Sunday · live by Day 7" },
 ];
 
 window.KIT_STEPS = [
@@ -12,7 +12,7 @@ window.KIT_STEPS = [
     why: "A goal without a number is a wish. A number with a plan is a decision.",
     questions: [
       { id: "goal", label: "What do you want this business to bring in over the next 12 months?", type: "text", placeholder: "e.g. $60,000" },
-      { id: "price", label: "What price are you imagining for your Flagship Offer?", type: "text", placeholder: "e.g. $997 (a guess is fine)" },
+      { id: "price", label: "Your Dreamy $500 Offer price", type: "text", placeholder: "e.g. $500, or your own number" },
       { id: "live", label: "How do you want to live because of it?", type: "textarea", placeholder: "More time with my girls, a home that feels like mine, freedom from asking permission…" },
       { id: "hours", label: "How many hours a week can you honestly give it?", type: "text", placeholder: "e.g. 8 hours, mostly evenings" },
     ],
@@ -32,7 +32,7 @@ window.KIT_STEPS = [
     done: ["I can describe her in one sentence", "Her frustrations and desires sound like her, not like a brochure"],
   },
   {
-    n: 3, thing: "flagship", title: "Name your Flagship Offer", anchor: true,
+    n: 3, thing: "flagship", title: "Name your Dreamy $500 Offer", anchor: true,
     why: "This is one of two steps everything else points back to. Name it, promise it and price it.",
     questions: [
       { id: "result", label: "What result do you help her get, start to finish?", type: "textarea", placeholder: "She goes from… to…" },
@@ -43,7 +43,7 @@ window.KIT_STEPS = [
     done: ["My offer has a name", "It has a one-line promise", "It has a price"],
   },
   {
-    n: 4, thing: "flagship", title: "Outline your flagship",
+    n: 4, thing: "flagship", title: "Outline your Dreamy $500 Offer",
     why: "You're not building the program this weekend. You're mapping it, so you can sell it with certainty.",
     questions: [
       { id: "chosen", label: "Which name did you choose? Edit it however you like.", type: "text" },
@@ -53,27 +53,27 @@ window.KIT_STEPS = [
     done: ["I have 3–5 modules", "Each module has a clear outcome", "I noticed which module gives the quickest visible result"],
   },
   {
-    n: 5, thing: "fastwin", title: "Pick your Fast Win Product", anchor: true,
-    why: "Your Fast Win is a small, irresistible piece of your flagship she can buy today and use this week. Small offer, big job.",
+    n: 5, thing: "fastwin", title: "Pick your Delicious Magnet", anchor: true,
+    why: "Your Delicious Magnet is a small, irresistible piece of your Dreamy $500 Offer she can buy today and use this week. Small offer, big job.",
     questions: [
       { id: "quickest", label: "Which module gives her the quickest visible result?", type: "textarea" },
       { id: "formatPref", label: "What format would you enjoy making?", type: "select", options: ["Let the app suggest", "Checklist", "Template", "Short guide (PDF)", "Mini video training", "Workbook"] },
     ],
-    draftLabel: "Give me 3 Fast Win ideas",
-    done: ["I chose one Fast Win", "Its name makes the result obvious"],
+    draftLabel: "Give me 3 Delicious Magnet ideas",
+    done: ["I chose one Delicious Magnet", "Its name makes the result obvious"],
   },
   {
-    n: 6, thing: "fastwin", title: "Create your Fast Win",
+    n: 6, thing: "fastwin", title: "Create your Delicious Magnet",
     why: "Done is better than perfect. She doesn't need a masterpiece. She needs a quick result from someone she trusts.",
     questions: [
-      { id: "fastwinName", label: "Your Fast Win's name and format", type: "text", placeholder: "e.g. The 15-Minute Homeschool Morning (checklist + guide)" },
+      { id: "fastwinName", label: "Your Delicious Magnet's name and format", type: "text", placeholder: "e.g. The 15-Minute Homeschool Morning (checklist + guide)" },
       { id: "knowhow", label: "Explain how you get this result, like you're telling a friend over coffee. Add your stories and little tricks.", type: "textarea" },
     ],
-    draftLabel: "Draft my Fast Win",
+    draftLabel: "Draft my Delicious Magnet",
     done: ["I added my own stories and examples", "I designed it in Canva or recorded it", "It's saved as a PDF or video, ready to deliver"],
   },
   {
-    n: 7, thing: "fastwin", title: "Price your Fast Win",
+    n: 7, thing: "fastwin", title: "Price your Delicious Magnet",
     why: "This price isn't a statement about your worth. It's a doorway.",
     questions: [
       { id: "pricePref", label: "Which price feels right?", type: "select", options: ["Help me decide", "$27", "$37", "$47"] },
@@ -94,7 +94,7 @@ window.KIT_STEPS = [
   },
   {
     n: 9, thing: "fastwin", title: "Write your sales page",
-    why: "This is where your Fast Win gets its stage. Read it out loud, and change any line that sounds like a brochure.",
+    why: "This is where your Delicious Magnet gets its stage. Read it out loud, and change any line that sounds like a brochure.",
     questions: [
       { id: "story", label: "A short version of your story she should hear", type: "textarea" },
       { id: "guarantee", label: "Your refund promise, if you offer one", type: "text", placeholder: "e.g. 14-day refund, no questions asked" },
@@ -108,11 +108,11 @@ window.KIT_STEPS = [
     n: 10, thing: "fastwin", title: "Checkout, delivery and emails",
     why: "This is the step that makes your business work while you're making dinner.",
     questions: [
-      { id: "delivery", label: "How will she receive her Fast Win?", type: "select", options: ["Download link (PDF)", "Video link", "Course area in my tool", "Not sure yet"] },
+      { id: "delivery", label: "How will she receive her Delicious Magnet?", type: "select", options: ["Download link (PDF)", "Video link", "Course area in my tool", "Not sure yet"] },
     ],
     draftLabel: "Write my 5 emails",
     tool: "checkout",
-    done: ["Payment is connected", "My Fast Win is uploaded", "My 5 emails are loaded", "I made a test purchase and got my own emails"],
+    done: ["Payment is connected", "My Delicious Magnet is uploaded", "My 5 emails are loaded", "I made a test purchase and got my own emails"],
   },
   {
     n: 11, thing: "adset", title: "Write your 12 posts",
@@ -125,12 +125,12 @@ window.KIT_STEPS = [
     done: ["At least 6 posts are live or scheduled"],
   },
   {
-    n: 12, thing: "adset", title: "Your Freeze-the-Scroll Ad Set",
+    n: 12, thing: "adset", title: "Your Disruptive Ad",
     why: "Your hook is everything. It has to sound like something she's thought to herself at 11 o'clock at night.",
     questions: [
       { id: "adStyle", label: "Which ad will you make first?", type: "select", options: ["Talking-to-camera video", "Image ad", "Both"] },
     ],
-    draftLabel: "Write my ad set",
+    draftLabel: "Write my disruptive ad",
     done: ["I picked my hook", "I recorded or designed one ad", "I read the caption out loud"],
   },
   {
@@ -183,11 +183,11 @@ window.KIT_TOOLS = {
       "Create your free Systeme.io account and connect Stripe or PayPal in your payment settings.",
       "Create a new funnel for selling a product, and pick a sales page template you like.",
       "Set your brand colors and fonts from your design sheet, then paste each block of your sales page into the matching section.",
-      "Add your Fast Win as a product at your price, and attach it to the order form.",
+      "Add your Delicious Magnet as a product at your price, and attach it to the order form.",
       "Preview it on your phone and read it out loud one more time.",
     ],
     checkout: [
-      "On the thank-you page (or in your delivery email), add the download link or access to your Fast Win.",
+      "On the thank-you page (or in your delivery email), add the download link or access to your Delicious Magnet.",
       "Create an email campaign with your 5 emails, spaced one day apart.",
       "Add an automation: when someone buys, add them to that campaign.",
       "Buy your own product to test it. Check the delivery and your first email, then refund yourself if you want.",
@@ -199,7 +199,7 @@ window.KIT_TOOLS = {
     salespage: [
       "In your Stan Store, add a new product for a digital download or course.",
       "Paste your headline, description, bullets and FAQ into the product page.",
-      "Upload your Fast Win file or video, and set your price.",
+      "Upload your Delicious Magnet file or video, and set your price.",
       "Preview it on your phone and read it out loud one more time.",
     ],
     checkout: [

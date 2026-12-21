@@ -1,6 +1,6 @@
 # Low Maintenance Millionheir Launch Kit
 
-A guided app (launchkit.millionheir.co) that walks a buyer through building her low-ticket funnel in one long weekend: her Flagship Offer, her Fast Win Product and her Freeze-the-Scroll Ad Set, in 14 steps plus a brand kit. Each step has Robyn-Ann's video, a few questions, and an AI draft in the buyer's own voice. It ends with the Millionheir Map (a PDF of everything) and the MILLIONHEIR Membership invitation.
+A guided app (launchkit.millionheir.co) that walks a buyer through building her low-ticket funnel in one long weekend: her Dreamy $500 Offer, her Delicious Magnet and her Disruptive Ad, in 14 steps plus a brand kit. Each step has Robyn-Ann's video, a few questions, and an AI draft in the buyer's own voice. It ends with the Millionheir Map (a PDF of everything) and the MILLIONHEIR Membership invitation.
 
 ## How it works
 - `public/` is the app buyers see. `public/steps.js` holds every step's questions, finish lines and tool guides; `public/config.js` holds the video IDs and membership link.
